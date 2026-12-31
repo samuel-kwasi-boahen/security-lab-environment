@@ -26,7 +26,7 @@ Is the internet's directory system that translates human readable domain names l
           2a00:1450:4009:c0b::8b
           2a00:1450:4009:c0b::8a
           2a00:1450:4009:c0b::64
-          142.251.209.142 addresses, showing the name-to-number lookup DNS performs.] |
+          142.251.209.142 addresses, showing the name-to-number lookup DNS performs. |
 | ping | Tests reachability and response time |  Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
     Minimum = 175ms, Maximum = 215ms, Average = 190ms |
