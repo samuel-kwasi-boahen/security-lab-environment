@@ -31,3 +31,16 @@ Is the internet's directory system that translates human readable domain names l
 Approximate round trip times in milli-seconds:
     Minimum = 175ms, Maximum = 215ms, Average = 190ms |
 | tracert | Shows the route to a destination | Reached the destination in 24 hops. Hop 1 is the local router. Some hops showed timeouts. |
+## Command output (addresses redacted)
+
+### ipconfig
+![Output of ipconfig with addresses redacted](images/ipconfig.png)
+
+### nslookup
+![Output of nslookup resolving google.com](images/nslookup.png)
+
+### ping
+![Output of ping to google.com](images/ping.png)
+
+### tracert
+![Output of tracert showing the route to google.com](images/tracert.png)
