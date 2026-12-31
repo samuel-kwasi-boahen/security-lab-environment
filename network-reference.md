@@ -23,10 +23,9 @@ Is the internet's directory system that translates human readable domain names l
 |---|---|---|
 | ipconfig | Shows network settings | Connected over Ethernet. Private IPv4 address in the 192.168.x range, with a default gateway |
 | nslookup | Resolves a name to an address | google.com resolved to 2a00:1450:4009:c0b::71, 2a00:1450:4009:c0b::8b, 2a00:1450:4009:c0b::8a, 2a00:1450:4009:c0b::64, 142.251.209.142 addresses, showing the name-to-number lookup DNS performs. |
-| ping | Tests reachability and response time |  Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
-Approximate round trip times in milli-seconds:
-    Minimum = 175ms, Maximum = 215ms, Average = 190ms |
+| ping | Tests reachability and response time | Packets: Sent = 4, Received = 4, Lost = 0 (0% loss), Approximate round trip times in milli-seconds: Minimum = 175ms, Maximum = 215ms, Average = 190ms |
 | tracert | Shows the route to a destination | Reached the destination in 24 hops. Hop 1 is the local router. Some hops showed timeouts. |
+
 ## Command output (addresses redacted)
 
 ### ipconfig
